@@ -1,3 +1,4 @@
+import {observeLanding} from "./traffic.js";
 // Vite bundling imports 
 import './css/tailwind.css'
 import './css/index.css'
@@ -614,3 +615,5 @@ if (document.readyState === 'loading') {
 } else {
     init()
 }
+
+observeLanding();
